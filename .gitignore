@@ -1,0 +1,19 @@
+# Gradle / build
+.gradle/
+build/
+app/build/
+local.properties
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# APK 产物（通过 GitHub Releases 分发）
+*.apk
+
+# 其他
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
